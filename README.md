@@ -280,7 +280,69 @@
           <tr style="font-weight:700"><td colspan="3" style="text-align:right">SGPA (Semester 2)</td><td>15</td><td>2.76</td></tr>
         </tbody>
       </table>
+<h3 style="margin:0 0 8px 0;color:#1b1b1b">Fall Semester — 3</h3>
 
+<table style="margin-bottom:12px">
+<thead>
+<tr>
+<th>Course</th>
+<th>Grade</th>
+<th>Grade Point</th>
+<th>Credit Hours</th>
+<th>Grade Points Earned</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr>
+<td>Globalization & International Relations</td>
+<td>B+</td>
+<td>3.3</td>
+<td>3</td>
+<td>9.90</td>
+</tr>
+
+<tr>
+<td>International Relations: 1648-1945</td>
+<td>B</td>
+<td>3.0</td>
+<td>3</td>
+<td>9.00</td>
+</tr>
+
+<tr>
+<td>Introduction to Political Science - I</td>
+<td>A-</td>
+<td>3.7</td>
+<td>3</td>
+<td>11.10</td>
+</tr>
+
+<tr>
+<td>Public Administration</td>
+<td>A</td>
+<td>4.0</td>
+<td>3</td>
+<td>12.00</td>
+</tr>
+
+<tr>
+<td>Quantitative Reasoning-II</td>
+<td>B+</td>
+<td>3.3</td>
+<td>3</td>
+<td>9.90</td>
+</tr>
+
+<tr style="font-weight:700">
+<td colspan="3" style="text-align:right">SGPA (Semester 3)</td>
+<td>15</td>
+<td>3.46</td>
+</tr>
+
+</tbody>
+</table>
       <div style="display:flex;justify-content:flex-end;gap:18px;align-items:center">
         <div style="text-align:right">
           <div style="font-size:14px;color:#555">Total Credits Earned: <strong>32</strong></div>
