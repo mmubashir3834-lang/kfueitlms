@@ -335,7 +335,7 @@
 <td>9.90</td>
 </tr>
 
-<tr class="semester-gpa" data-sgpa="3.46" style="font-weight:700">
+<tr class="semester-gpa" data-sgpa="2.91" style="font-weight:700">
 <td colspan="3" style="text-align:right">SGPA (Semester 3)</td>
 <td>15</td>
 <td>2.91</td>
