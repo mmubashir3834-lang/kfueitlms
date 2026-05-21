@@ -297,14 +297,6 @@
 
 <tr>
 <td>Globalization & International Relations</td>
-<td>B+</td>
-<td>3.3</td>
-<td>3</td>
-<td>9.90</td>
-</tr>
-
-<tr>
-<td>International Relations: 1648-1945</td>
 <td>B</td>
 <td>3.0</td>
 <td>3</td>
@@ -312,7 +304,23 @@
 </tr>
 
 <tr>
+<td>International Relations: 1648-1945</td>
+<td>C+</td>
+<td>2.3</td>
+<td>3</td>
+<td>6.90</td>
+</tr>
+
+<tr>
 <td>Introduction to Political Science - I</td>
+<td>B</td>
+<td>3.0</td>
+<td>3</td>
+<td>9.00</td>
+</tr>
+
+<tr>
+<td>Public Administration</td>
 <td>A-</td>
 <td>3.7</td>
 <td>3</td>
@@ -320,19 +328,11 @@
 </tr>
 
 <tr>
-<td>Public Administration</td>
-<td>A</td>
-<td>4.0</td>
-<td>3</td>
-<td>12.00</td>
-</tr>
-
-<tr>
 <td>Quantitative Reasoning-II</td>
-<td>B+</td>
-<td>3.3</td>
+<td>B-</td>
+<td>2.7</td>
 <td>3</td>
-<td>9.90</td>
+<td>8.10</td>
 </tr>
 
 <tr class="semester-gpa" data-sgpa="2.91" style="font-weight:700">
