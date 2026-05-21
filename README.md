@@ -354,6 +354,86 @@ CGPA:
 </div>
         </div>
       </div>
+      <h3 style="margin:0 0 8px 0;color:#1b1b1b">
+Spring Semester — 4
+</h3>
+
+<table style="margin-bottom:12px">
+
+<thead>
+<tr>
+<th>Course</th>
+<th>Grade</th>
+<th>Grade Point</th>
+<th>Credit Hours</th>
+<th>Grade Points Earned</th>
+</tr>
+</thead>
+
+<tbody>
+
+<tr class="course-row">
+<td>International Relations Since 1945</td>
+
+<td class="grade">B</td>
+
+<td class="grade-point">3.0</td>
+
+<td class="credit-hours">3</td>
+
+<td class="earned-points">0.00</td>
+</tr>
+
+<tr class="course-row">
+<td>Evolution of State</td>
+
+<td class="grade">B-</td>
+
+<td class="grade-point">2.7</td>
+
+<td class="credit-hours">3</td>
+
+<td class="earned-points">0.00</td>
+</tr>
+
+<tr class="course-row">
+<td>Foreign Policy Analysis</td>
+
+<td class="grade">B</td>
+
+<td class="grade-point">3.0</td>
+
+<td class="credit-hours">3</td>
+
+<td class="earned-points">0.00</td>
+</tr>
+
+<tr class="course-row">
+<td>Introduction to Entrepreneurship</td>
+
+<td class="grade">B+</td>
+
+<td class="grade-point">3.3</td>
+
+<td class="credit-hours">2</td>
+
+<td class="earned-points">0.00</td>
+</tr>
+
+<tr class="semester-gpa" style="font-weight:700">
+
+<td colspan="3" style="text-align:right">
+SGPA (Semester 4)
+</td>
+
+<td class="semester-credits">11</td>
+
+<td class="semester-sgpa">0.00</td>
+
+</tr>
+
+</tbody>
+</table>
 
       <p class="small" style="margin-top:12px">Note: Above transcript is a mock design that mirrors the KFUEIT look. Grades & GPA values are set to match the requested SGPA/CGPA.</p>
 
