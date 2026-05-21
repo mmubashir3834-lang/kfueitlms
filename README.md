@@ -263,7 +263,7 @@
           <tr><td>IRRE-1101 Intro to Int'l Relations</td><td>D</td><td>1.0</td><td>3</td><td>3.00</td></tr>
           <tr><td>SSCI-2126 Intro to Psychology</td><td>A-</td><td>3.7</td><td>2</td><td>7.40</td></tr>
           <tr><td>URDU-1112 Urdu Adab</td><td>D+</td><td>1.3</td><td>3</td><td>3.90</td></tr>
-          <tr style="font-weight:700"><td colspan="3" style="text-align:right">SGPA (Semester 1)</td><td>17</td><td>2.81</td></tr>
+         <tr class="semester-gpa" data-sgpa="2.81" style="font-weight:700"></tr>
         </tbody>
       </table>
 
@@ -277,7 +277,7 @@
           <tr><td>COSC-1205 Introduction to ICT-Lab</td><td>B+</td><td>3.3</td><td>1</td><td>3.30</td></tr>
           <tr><td>MATH-1106 Quantitative Reasoning-I</td><td>D</td><td>1.0</td><td>3</td><td>3.00</td></tr>
           <tr><td>ENSC-1113 The Science of Global Challenges</td><td>B</td><td>3.0</td><td>3</td><td>9.00</td></tr>
-          <tr style="font-weight:700"><td colspan="3" style="text-align:right">SGPA (Semester 2)</td><td>15</td><td>2.76</td></tr>
+          <tr class="semester-gpa" data-sgpa="2.76" style="font-weight:700"><td colspan="3" style="text-align:right">SGPA (Semester 2)</td><td>15</td><td>2.76</td></tr>
         </tbody>
       </table>
 <h3 style="margin:0 0 8px 0;color:#1b1b1b">Fall Semester — 3</h3>
@@ -335,7 +335,7 @@
 <td>9.90</td>
 </tr>
 
-<tr style="font-weight:700">
+<tr class="semester-gpa" data-sgpa="3.46" style="font-weight:700">
 <td colspan="3" style="text-align:right">SGPA (Semester 3)</td>
 <td>15</td>
 <td>3.46</td>
@@ -346,7 +346,12 @@
       <div style="display:flex;justify-content:flex-end;gap:18px;align-items:center">
         <div style="text-align:right">
           <div style="font-size:14px;color:#555">Total Credits Earned: <strong>32</strong></div>
-          <div style="font-size:16px;margin-top:6px">CGPA: <strong style="color:var(--dark-green);font-size:18px">2.79</strong></div>
+         <div style="font-size:16px;margin-top:6px">
+CGPA:
+<strong id="cgpaValue" style="color:var(--dark-green);font-size:18px">
+0.00
+</strong>
+</div>
         </div>
       </div>
 
@@ -536,9 +541,35 @@
     doc.setTextColor(0,0,0);
     doc.text("Semester Results:", left, startY + 100);
     doc.setFontSize(11);
-    doc.text("1st Semester — SGPA: 2.81", left, startY + 120);
-    doc.text("2nd Semester — SGPA: 2.76", left, startY + 136);
-    doc.text("Cumulative CGPA — 2.79", left, startY + 152);
+// AUTO SEMESTER PDF DATA
+
+const semesterRows =
+document.querySelectorAll(".semester-gpa");
+
+let y = startY + 120;
+
+semesterRows.forEach((row,index)=>{
+
+  const sgpa = row.dataset.sgpa;
+
+  doc.text(
+    `Semester ${index+1} — SGPA: ${sgpa}`,
+    left,
+    y
+  );
+
+  y += 18;
+});
+
+// AUTO CGPA
+const finalCGPA =
+document.getElementById("cgpaValue").innerText;
+
+doc.text(
+  `Cumulative CGPA — ${finalCGPA}`,
+  left,
+  y + 10
+);
 
     // try to add image (if exists)
     const imgSrc = document.getElementById("studentPhoto").src;
@@ -589,6 +620,25 @@
       doLogin();
     }
   });
+  // AUTO CGPA CALCULATOR
+function calculateCGPA(){
+
+  const semesters =
+  document.querySelectorAll(".semester-gpa");
+
+  let total = 0;
+
+  semesters.forEach(row=>{
+    total += parseFloat(row.dataset.sgpa);
+  });
+
+  let cgpa = total / semesters.length;
+
+  document.getElementById("cgpaValue")
+  .innerText = cgpa.toFixed(2);
+}
+
+calculateCGPA();
 </script>
 
 </body>
