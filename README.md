@@ -252,7 +252,7 @@
         </div>
       </div>
 
-      <h3 style="margin:0 0 8px 0;color:#1b1b1b">Fall Semester — 1 (Example)</h3>
+      <h3 style="margin:0 0 8px 0;color:#1b1b1b">Fall Semester — 1</h3>
       <table style="margin-bottom:12px">
         <thead><tr><th>Course</th><th>Grade</th><th>Grade Point</th><th>Credit Hours</th><th>Grade Points Earned</th></tr></thead>
         <tbody>
@@ -267,7 +267,7 @@
         </tbody>
       </table>
 
-      <h3 style="margin:0 0 8px 0;color:#1b1b1b">Spring Semester — 2 (Example)</h3>
+      <h3 style="margin:0 0 8px 0;color:#1b1b1b">Spring Semester — 2</h3>
       <table style="margin-bottom:12px">
         <thead><tr><th>Course</th><th>Grade</th><th>Grade Point</th><th>Credit Hours</th><th>Grade Points Earned</th></tr></thead>
         <tbody>
