@@ -343,6 +343,42 @@
 
 </tbody>
 </table>
+</tbody>
+</table>
+
+<!-- SEMESTER 4 YAHAN SE START HOGA -->
+<h3 style="margin:0 0 8px 0;color:#1b1b1b">
+  Spring Semester — 4
+</h3>
+
+<table style="margin-bottom:12px">
+  <thead>
+    <tr>
+      <th>Course</th>
+      <th>Grade</th>
+      <th>Grade Point</th>
+      <th>Credit Hours</th>
+      <th>Grade Points Earned</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr><td>IRRE-2105 International Relations Since 1945</td><td>B</td><td>3.0</td><td>3</td><td>9.00</td></tr>
+    <tr><td>IRRE-2107 Evolution of State</td><td>B</td><td>3.0</td><td>3</td><td>9.00</td></tr>
+    <tr><td>IRRE-2108 Foreign Policy Analysis</td><td>B+</td><td>3.3</td><td>3</td><td>9.90</td></tr>
+    <tr><td>IRRE-2109 Public International Law-I</td><td>B+</td><td>3.3</td><td>3</td><td>9.90</td></tr>
+    <tr><td>MSCI-2113 Introduction to Entrepreneurship</td><td>C+</td><td>2.3</td><td>2</td><td>4.60</td></tr>
+    <tr><td>ISLS-1128 Islamic Studies</td><td>B+</td><td>3.3</td><td>2</td><td>6.60</td></tr>
+
+    <tr class="semester-gpa" data-sgpa="3.06" style="font-weight:700">
+      <td colspan="3" style="text-align:right">SGPA (Semester 4)</td>
+      <td>16</td>
+      <td>3.06</td>
+    </tr>
+  </tbody>
+</table>
+<!-- SEMESTER 4 YAHAN KHATAM HOGA -->
+
+<div style="display:flex;justify-content:flex-end;gap:18px;align-items:center">
       <div style="display:flex;justify-content:flex-end;gap:18px;align-items:center">
         <div style="text-align:right">
           <div style="font-size:14px;color:#555">Total Credits Earned: <strong>32</strong></div>
